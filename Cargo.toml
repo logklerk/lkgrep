@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "High-speed hybrid Multi-Core CPU (Rayon) and Vulkan GPU (wgpu) grep utility"
 license = "MIT"
-repository = "https://github.com/regawaras/lk/modules/lkgrep"
+repository = "https://github.com/logklerk/lkgrep"
 readme = "README.md"
 
 [[bin]]
