@@ -1,0 +1,18 @@
+[package]
+name = "lkgrep"
+version = "0.1.0"
+edition = "2021"
+description = "High-speed hybrid Multi-Core CPU (Rayon) and Vulkan GPU (wgpu) grep utility"
+license = "MIT"
+repository = "https://github.com/regawaras/lk/modules/lkgrep"
+readme = "README.md"
+
+[[bin]]
+name = "lkgrep"
+path = "src/main.rs"
+
+[dependencies]
+wgpu = "24.0"
+pollster = "0.4"
+bytemuck = { version = "1.21", features = ["derive"] }
+rayon = "1.10"
